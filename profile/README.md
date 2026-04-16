@@ -4,14 +4,14 @@ We're a fintech startup building the financial OS for SMEs and startups.
 
 We allow business owners to make better decisions and accountants to focus on advising their clients.
 
-Today, we serve over 1 million SMEs in France and over 6000 accounting firms that provides them bookkeeping
+Today, we serve over 1 million SMEs in France and over 6000 accounting firms that provide them bookkeeping
 services.
 
-From a more technical standpoint, we do have:
+From a more technical standpoint, we have:
 - 250k weekly active SME users
 - 45k weekly active accountants
 
-During a typical workday, we do handle:
+During a typical workday, we handle:
 - about 10k HTTP requests / second
 - about 1k background jobs / second
 - about 130k queries / second to our Postgresql cluster
